@@ -41,13 +41,13 @@
 <img src="./prompt-analytics.svg" alt="$ ./github-analytics.sh" height="34">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=manu-1-1&show_icons=true&theme=transparent&title_color=00F5D4&icon_color=00B4D8&text_color=CDD9E5&border_color=00F5D4&hide_border=false&bg_color=0D1117" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api?username=manu-1-1&show_icons=true&theme=transparent&title_color=00F5D4&icon_color=00B4D8&text_color=CDD9E5&border_color=00F5D4&hide_border=false&bg_color=0D1117" height="160" />
   &nbsp;
   <img src="https://streak-stats.demolab.com?user=manu-1-1&theme=transparent&background=0D1117&border=00F5D4&ring=00F5D4&fire=00B4D8&currStreakNum=00F5D4&sideNums=CDD9E5&currStreakLabel=00B4D8&sideLabels=CDD9E5&dates=CDD9E5" height="160" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manu-1-1&layout=compact&theme=transparent&title_color=00F5D4&text_color=CDD9E5&border_color=00F5D4&bg_color=0D1117&langs_count=8" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=manu-1-1&layout=compact&theme=transparent&title_color=00F5D4&text_color=CDD9E5&border_color=00F5D4&bg_color=0D1117&langs_count=8" />
 </p>
 
 <p align="center"><img src="./divider.svg" width="100%" height="12"></p>
@@ -55,7 +55,7 @@
 <img src="./prompt-trophies.svg" alt="$ cat trophies.json" height="34">
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=manu-1-1&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=8" />
+  <img src="https://github-trophy.vercel.app/?username=manu-1-1&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=8" />
 </p>
 
 <p align="center"><img src="./divider.svg" width="100%" height="12"></p>
