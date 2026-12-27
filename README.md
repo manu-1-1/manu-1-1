@@ -31,17 +31,11 @@
 <img src="./prompt-coding.svg" alt="$ cat coding-profiles.cfg" height="34">
 
 <p align="center">
-  <a href="https://leetcode.com/u/manu_11_/">
-    <img src="https://img.shields.io/badge/LeetCode-manu__11__-00F5D4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://leetcode.com/u/manu_11_/"><img src="https://img.shields.io/badge/LeetCode-manu__11__-00F5D4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p">
-    <img src="https://img.shields.io/badge/Stack%20Overflow-Manukrishna%20J%20P-00B4D8?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p"><img src="https://img.shields.io/badge/Stack_Overflow-Manukrishna_J_P-00B4D8?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0D1117" alt="Stack Overflow" /></a>
   &nbsp;
-  <a href="https://orcid.org/0009-0000-9654-9732">
-    <img src="https://img.shields.io/badge/ORCID-0009--0000--9654--9732-00F5D4?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://orcid.org/0009-0000-9654-9732"><img src="https://img.shields.io/badge/ORCID-0009_0000_9654_9732-00F5D4?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0D1117" alt="ORCID" /></a>
 </p>
 
 <p align="center"><img src="./divider.svg" width="100%" height="12"></p>
@@ -103,29 +97,17 @@
 <img src="./prompt-connect.svg" alt="$ ./connect.sh --all" height="34">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manukrishna-jp">
-    <img src="https://img.shields.io/badge/LinkedIn-Manukrishna%20JP-00B4D8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://www.linkedin.com/in/manukrishna-jp"><img src="https://img.shields.io/badge/LinkedIn-Manukrishna%20JP-00B4D8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:manukrishna06211@gmail.com">
-    <img src="https://img.shields.io/badge/Email-manukrishna06211%40gmail.com-00F5D4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="mailto:manukrishna06211@gmail.com"><img src="https://img.shields.io/badge/Email-manukrishna06211%40gmail.com-00F5D4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
   &nbsp;
-  <a href="https://github.com/manu-1-1">
-    <img src="https://img.shields.io/badge/GitHub-manu--1--1-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://github.com/manu-1-1"><img src="https://img.shields.io/badge/GitHub-manu--1--1-00B4D8?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" /></a>
   &nbsp;
-  <a href="https://leetcode.com/u/manu_11_/">
-    <img src="https://img.shields.io/badge/LeetCode-manu__11__-00F5D4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://leetcode.com/u/manu_11_/"><img src="https://img.shields.io/badge/LeetCode-manu__11__-00F5D4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p">
-    <img src="https://img.shields.io/badge/Stack%20Overflow-Manukrishna%20J%20P-00B4D8?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p"><img src="https://img.shields.io/badge/Stack_Overflow-Manukrishna_J_P-00B4D8?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0D1117" alt="Stack Overflow" /></a>
   &nbsp;
-  <a href="https://orcid.org/0009-0000-9654-9732">
-    <img src="https://img.shields.io/badge/ORCID-0009--0000--9654--9732-00F5D4?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://orcid.org/0009-0000-9654-9732"><img src="https://img.shields.io/badge/ORCID-0009_0000_9654_9732-00F5D4?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0D1117" alt="ORCID" /></a>
 </p>
 
 <p align="center">
