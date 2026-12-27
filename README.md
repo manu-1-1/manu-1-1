@@ -33,9 +33,9 @@
 <p align="center">
   <a href="https://leetcode.com/u/manu_11_/"><img src="https://img.shields.io/badge/LeetCode-manu__11__-00F5D4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p"><img src="https://img.shields.io/badge/Stack_Overflow-Manukrishna_J_P-00B4D8?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0D1117" alt="Stack Overflow" /></a>
+  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p"><img src="./badge-stackoverflow.svg" alt="Stack Overflow" /></a>
   &nbsp;
-  <a href="https://orcid.org/0009-0000-9654-9732"><img src="https://img.shields.io/badge/ORCID-0009_0000_9654_9732-00F5D4?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0D1117" alt="ORCID" /></a>
+  <a href="https://orcid.org/0009-0000-9654-9732"><img src="./badge-orcid.svg" alt="ORCID" /></a>
 </p>
 
 <p align="center"><img src="./divider.svg" width="100%" height="12"></p>
@@ -105,9 +105,9 @@
   &nbsp;
   <a href="https://leetcode.com/u/manu_11_/"><img src="https://img.shields.io/badge/LeetCode-manu__11__-00F5D4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p"><img src="https://img.shields.io/badge/Stack_Overflow-Manukrishna_J_P-00B4D8?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0D1117" alt="Stack Overflow" /></a>
+  <a href="https://stackoverflow.com/users/32882883/manukrishna-j-p"><img src="./badge-stackoverflow.svg" alt="Stack Overflow" /></a>
   &nbsp;
-  <a href="https://orcid.org/0009-0000-9654-9732"><img src="https://img.shields.io/badge/ORCID-0009_0000_9654_9732-00F5D4?style=for-the-badge&logo=orcid&logoColor=white&labelColor=0D1117" alt="ORCID" /></a>
+  <a href="https://orcid.org/0009-0000-9654-9732"><img src="./badge-orcid.svg" alt="ORCID" /></a>
 </p>
 
 <p align="center">
