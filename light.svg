@@ -62,28 +62,38 @@
 
   
   <clipPath id="clip_role0">
-    <rect x="0" y="0" width="0" height="30">
-      <animate id="role0_in" attributeName="width" from="0" to="286.2" begin="0s;role4_end.end" dur="0.9s" fill="freeze"/>
+    <rect x="591" y="106" width="0" height="38">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.05;0.14;0.185;1"
+        values="0;310;310;0;0"/>
     </rect>
   </clipPath>
   <clipPath id="clip_role1">
-    <rect x="0" y="0" width="0" height="30">
-      <animate id="role1_in" attributeName="width" from="0" to="243.8" begin="role0_out.end" dur="0.9s" fill="freeze"/>
+    <rect x="591" y="106" width="0" height="38">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.2;0.25;0.34;0.385;1"
+        values="0;0;310;310;0;0"/>
     </rect>
   </clipPath>
   <clipPath id="clip_role2">
-    <rect x="0" y="0" width="0" height="30">
-      <animate id="role2_in" attributeName="width" from="0" to="254.4" begin="role1_out.end" dur="0.9s" fill="freeze"/>
+    <rect x="591" y="106" width="0" height="38">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.4;0.45;0.54;0.585;1"
+        values="0;0;296;296;0;0"/>
     </rect>
   </clipPath>
   <clipPath id="clip_role3">
-    <rect x="0" y="0" width="0" height="30">
-      <animate id="role3_in" attributeName="width" from="0" to="275.6" begin="role2_out.end" dur="0.9s" fill="freeze"/>
+    <rect x="591" y="106" width="0" height="38">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.6;0.65;0.74;0.785;1"
+        values="0;0;322;322;0;0"/>
     </rect>
   </clipPath>
   <clipPath id="clip_role4">
-    <rect x="0" y="0" width="0" height="30">
-      <animate id="role4_in" attributeName="width" from="0" to="243.8" begin="role3_out.end" dur="0.9s" fill="freeze"/>
+    <rect x="591" y="106" width="0" height="38">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.8;0.85;0.94;0.985;1"
+        values="0;0;310;310;0;0"/>
     </rect>
   </clipPath>
 </defs>
@@ -191,8 +201,8 @@
     <circle cx="565" cy="46" r="6" fill="#EF4444" opacity="0.85"/>
     <circle cx="585" cy="46" r="6" fill="#F59E0B" opacity="0.85"/>
     <circle cx="605" cy="46" r="6" fill="#10B981" opacity="0.85"/>
-    <text x="631" y="50" font-family="monospace" font-size="12" fill="#5B6B84">manu@portfolio: ~</text>
-    <line x1="535" y1="66" x2="1162" y2="66" stroke="rgba(0,245,212,0.16)" stroke-width="1"/>
+    <text x="631" y="50" font-family="monospace" font-size="12.5" fill="#94A3B8">manu@portfolio: ~</text>
+    <line x1="535" y1="66" x2="1162" y2="66" stroke="rgba(0,245,212,0.28)" stroke-width="1"/>
 
     <text x="591" y="102" font-family="'JetBrains Mono',monospace" font-size="26" font-weight="700" fill="#F8FAFC">
       Hi <tspan fill="#F8FAFC">👋</tspan> I'm Manukrishna JP
@@ -201,66 +211,47 @@
 
     
   <g clip-path="url(#clip_role0)">
-    <text x="591" y="134" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="url(#accentGrad)">Frontend-ish Full Stack Dev</text>
+    <text x="591" y="136" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="#00F5D4">Cybersecurity Undergrad</text>
   </g>
-  <rect x="591" y="112" width="3" height="26" fill="#00F5D4" opacity="0">
-    <animate attributeName="opacity" from="1" to="1" begin="0s;role4_out.end" dur="0.9s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;0;1" begin="role0_in.end" dur="0.5s" repeatCount="3"/>
-    <animate id="role0_out" attributeName="opacity" from="1" to="0" begin="role0_in.end+1.6s" dur="0.01s" fill="freeze"/>
-  </rect>
   <g clip-path="url(#clip_role1)">
-    <text x="591" y="134" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="url(#accentGrad)">Cybersecurity Undergrad</text>
+    <text x="591" y="136" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="#00F5D4">Full-Stack Software Dev</text>
   </g>
-  <rect x="591" y="112" width="3" height="26" fill="#00F5D4" opacity="0">
-    <animate attributeName="opacity" from="1" to="1" begin="role0_out.end" dur="0.9s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;0;1" begin="role1_in.end" dur="0.5s" repeatCount="3"/>
-    <animate id="role1_out" attributeName="opacity" from="1" to="0" begin="role1_in.end+1.6s" dur="0.01s" fill="freeze"/>
-  </rect>
   <g clip-path="url(#clip_role2)">
-    <text x="591" y="134" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="url(#accentGrad)">AI / RAG Systems Builder</text>
+    <text x="591" y="136" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="#00F5D4">AI / RAG &amp; MCP Builder</text>
   </g>
-  <rect x="591" y="112" width="3" height="26" fill="#00F5D4" opacity="0">
-    <animate attributeName="opacity" from="1" to="1" begin="role1_out.end" dur="0.9s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;0;1" begin="role2_in.end" dur="0.5s" repeatCount="3"/>
-    <animate id="role2_out" attributeName="opacity" from="1" to="0" begin="role2_in.end+1.6s" dur="0.01s" fill="freeze"/>
-  </rect>
   <g clip-path="url(#clip_role3)">
-    <text x="591" y="134" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="url(#accentGrad)">Real-Time Systems Tinkerer</text>
+    <text x="591" y="136" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="#00F5D4">Cloud &amp; Systems Engineer</text>
   </g>
-  <rect x="591" y="112" width="3" height="26" fill="#00F5D4" opacity="0">
-    <animate attributeName="opacity" from="1" to="1" begin="role2_out.end" dur="0.9s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;0;1" begin="role3_in.end" dur="0.5s" repeatCount="3"/>
-    <animate id="role3_out" attributeName="opacity" from="1" to="0" begin="role3_in.end+1.6s" dur="0.01s" fill="freeze"/>
-  </rect>
   <g clip-path="url(#clip_role4)">
-    <text x="591" y="134" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="url(#accentGrad)">Open to SWE Internships</text>
+    <text x="591" y="136" font-family="'JetBrains Mono',monospace" font-size="21" font-weight="600" fill="#00F5D4">Open to SWE Internships</text>
   </g>
-  <rect x="591" y="112" width="3" height="26" fill="#00F5D4" opacity="0">
-    <animate attributeName="opacity" from="1" to="1" begin="role3_out.end" dur="0.9s" fill="freeze"/>
-    <animate attributeName="opacity" values="1;0;1" begin="role4_in.end" dur="0.5s" repeatCount="3"/>
-    <animate id="role4_out" attributeName="opacity" from="1" to="0" begin="role4_in.end+1.6s" dur="0.01s" fill="freeze"/>
+  <rect x="591" y="114" width="3" height="27" fill="#00F5D4" rx="1">
+    <animate attributeName="x" dur="18s" repeatCount="indefinite"
+      keyTimes="0;0.05;0.14;0.185;0.2;0.25;0.34;0.385;0.4;0.45;0.54;0.585;0.6;0.65;0.74;0.785;0.8;0.85;0.94;0.985;1"
+      values="591;896;896;591;591;896;896;591;591;882;882;591;591;908;908;591;591;896;896;591;591"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="0.8s" repeatCount="indefinite"/>
   </rect>
 
     
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="2.6s" dur="0.5s" fill="freeze"/>
+    <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.5s" fill="freeze"/>
     <text x="591" y="190" font-family="monospace" font-size="14" fill="#00F5D4">◈</text>
-    <text x="613" y="190" font-family="'JetBrains Mono',monospace" font-size="13.5" fill="#94A3B8">Coimbatore, Tamil Nadu, India</text>
+    <text x="613" y="190" font-family="'JetBrains Mono',monospace" font-size="14" fill="#E2E8F0">Coimbatore, Tamil Nadu, India</text>
   </g>
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="2.88s" dur="0.5s" fill="freeze"/>
-    <text x="591" y="217" font-family="monospace" font-size="14" fill="#00F5D4">▢</text>
-    <text x="613" y="217" font-family="'JetBrains Mono',monospace" font-size="13.5" fill="#94A3B8">B.Tech CS (Cybersecurity) @ Amrita, CGPA 9.24</text>
+    <animate attributeName="opacity" from="0" to="1" begin="0.85s" dur="0.5s" fill="freeze"/>
+    <text x="591" y="219" font-family="monospace" font-size="14" fill="#00F5D4">▢</text>
+    <text x="613" y="219" font-family="'JetBrains Mono',monospace" font-size="14" fill="#E2E8F0">B.Tech CS (Cybersecurity) @ Amrita · CGPA 9.29 / 10</text>
   </g>
   <g opacity="0">
-    <animate attributeName="opacity" from="0" to="1" begin="3.16s" dur="0.5s" fill="freeze"/>
-    <text x="591" y="244" font-family="monospace" font-size="14" fill="#00F5D4">✉</text>
-    <text x="613" y="244" font-family="'JetBrains Mono',monospace" font-size="13.5" fill="#94A3B8">themanu110206@gmail.com</text>
+    <animate attributeName="opacity" from="0" to="1" begin="1.1s" dur="0.5s" fill="freeze"/>
+    <text x="591" y="248" font-family="monospace" font-size="14" fill="#00F5D4">✉</text>
+    <text x="613" y="248" font-family="'JetBrains Mono',monospace" font-size="14" fill="#E2E8F0">manukrishna06211@gmail.com</text>
   </g>
 
-    <text x="591" y="324" font-family="monospace" font-size="12" fill="#5B6B84" opacity="0">
+    <text x="591" y="324" font-family="monospace" font-size="12.5" fill="#94A3B8" opacity="0">
       $ ls skills/
-      <animate attributeName="opacity" from="0" to="1" begin="3.9400000000000004s" dur="0.4s" fill="freeze"/>
+      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.4s" fill="freeze"/>
     </text>
     
   <g opacity="0" transform="translate(591,340)">
